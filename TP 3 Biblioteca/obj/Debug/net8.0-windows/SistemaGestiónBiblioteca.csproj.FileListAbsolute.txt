@@ -1,0 +1,7 @@
+C:\Users\lucia\Documents\Programacion\POO\SistemaGestiónBiblioteca\obj\Debug\net8.0-windows\SistemaGestiónBiblioteca.Form1.resources
+C:\Users\lucia\Documents\Programacion\POO\SistemaGestiónBiblioteca\obj\Debug\net8.0-windows\Vista.FormPrincipal.resources
+C:\Users\lucia\Documents\Programacion\POO\SistemaGestiónBiblioteca\obj\Debug\net8.0-windows\SistemaGestiónBiblioteca.csproj.GenerateResource.cache
+C:\Users\lucia\Documents\Programacion\POO\SistemaGestiónBiblioteca\obj\Debug\net8.0-windows\SistemaGestiónBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucia\Documents\Programacion\POO\SistemaGestiónBiblioteca\obj\Debug\net8.0-windows\SistemaGestiónBiblioteca.AssemblyInfoInputs.cache
+C:\Users\lucia\Documents\Programacion\POO\SistemaGestiónBiblioteca\obj\Debug\net8.0-windows\SistemaGestiónBiblioteca.AssemblyInfo.cs
+C:\Users\lucia\Documents\Programacion\POO\SistemaGestiónBiblioteca\obj\Debug\net8.0-windows\SistemaGestiónBiblioteca.csproj.CoreCompileInputs.cache

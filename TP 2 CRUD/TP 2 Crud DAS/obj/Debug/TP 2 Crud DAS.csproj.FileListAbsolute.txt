@@ -1,0 +1,32 @@
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\TP 2 Crud DAS.exe.config
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\TP 2 Crud DAS.exe
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\TP 2 Crud DAS.pdb
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\EntityFramework.dll
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\EntityFramework.xml
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Crud DAS.csproj.AssemblyReference.cache
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP_2_Crud_DAS.Properties.Resources.resources
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Crud DAS.csproj.GenerateResource.cache
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Crud DAS.csproj.CoreCompileInputs.cache
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Cru.A6BCD3DD.Up2Date
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Crud DAS.exe
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Crud DAS.pdb
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Crud DAS.exe.config
+C:\Users\isidr\source\repos\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP_2_Crud_DAS.GestionUsuarios.resources
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\TP 2 Crud DAS.exe.config
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\TP 2 Crud DAS.exe
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\TP 2 Crud DAS.pdb
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\EntityFramework.dll
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\EntityFramework.xml
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Crud DAS.csproj.AssemblyReference.cache
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Crud DAS.exe.config
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP_2_Crud_DAS.GestionUsuarios.resources
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP_2_Crud_DAS.Properties.Resources.resources
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Crud DAS.csproj.GenerateResource.cache
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Crud DAS.csproj.CoreCompileInputs.cache
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Cru.A6BCD3DD.Up2Date
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Crud DAS.exe
+C:\Users\isidr\OneDrive\Escritorio\TPS Programacion\TP 2 Crud DAS\TP 2 Crud DAS\obj\Debug\TP 2 Crud DAS.pdb

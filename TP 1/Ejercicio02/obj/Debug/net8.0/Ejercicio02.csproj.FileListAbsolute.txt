@@ -1,0 +1,56 @@
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\bin\Debug\net8.0\Ejercicio02.exe
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\bin\Debug\net8.0\Ejercicio02.deps.json
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\bin\Debug\net8.0\Ejercicio02.runtimeconfig.json
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\bin\Debug\net8.0\Ejercicio02.dll
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\bin\Debug\net8.0\Ejercicio02.pdb
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\obj\Debug\net8.0\Ejercicio02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\obj\Debug\net8.0\Ejercicio02.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\obj\Debug\net8.0\Ejercicio02.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\obj\Debug\net8.0\Ejercicio02.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\obj\Debug\net8.0\Ejercicio02.dll
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\obj\Debug\net8.0\refint\Ejercicio02.dll
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\obj\Debug\net8.0\Ejercicio02.pdb
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\obj\Debug\net8.0\Ejercicio02.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\Leonel Blumberg\Ejercicio02\obj\Debug\net8.0\ref\Ejercicio02.dll
+C:\Users\lucia\Documents\ddd\Ejercicio02\bin\Debug\net8.0\Ejercicio02.exe
+C:\Users\lucia\Documents\ddd\Ejercicio02\bin\Debug\net8.0\Ejercicio02.deps.json
+C:\Users\lucia\Documents\ddd\Ejercicio02\bin\Debug\net8.0\Ejercicio02.runtimeconfig.json
+C:\Users\lucia\Documents\ddd\Ejercicio02\bin\Debug\net8.0\Ejercicio02.dll
+C:\Users\lucia\Documents\ddd\Ejercicio02\bin\Debug\net8.0\Ejercicio02.pdb
+C:\Users\lucia\Documents\ddd\Ejercicio02\obj\Debug\net8.0\Ejercicio02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucia\Documents\ddd\Ejercicio02\obj\Debug\net8.0\Ejercicio02.AssemblyInfoInputs.cache
+C:\Users\lucia\Documents\ddd\Ejercicio02\obj\Debug\net8.0\Ejercicio02.AssemblyInfo.cs
+C:\Users\lucia\Documents\ddd\Ejercicio02\obj\Debug\net8.0\Ejercicio02.csproj.CoreCompileInputs.cache
+C:\Users\lucia\Documents\ddd\Ejercicio02\obj\Debug\net8.0\Ejercicio02.dll
+C:\Users\lucia\Documents\ddd\Ejercicio02\obj\Debug\net8.0\refint\Ejercicio02.dll
+C:\Users\lucia\Documents\ddd\Ejercicio02\obj\Debug\net8.0\Ejercicio02.pdb
+C:\Users\lucia\Documents\ddd\Ejercicio02\obj\Debug\net8.0\Ejercicio02.genruntimeconfig.cache
+C:\Users\lucia\Documents\ddd\Ejercicio02\obj\Debug\net8.0\ref\Ejercicio02.dll
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\bin\Debug\net8.0\Ejercicio02.exe
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\bin\Debug\net8.0\Ejercicio02.deps.json
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\bin\Debug\net8.0\Ejercicio02.runtimeconfig.json
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\bin\Debug\net8.0\Ejercicio02.dll
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\bin\Debug\net8.0\Ejercicio02.pdb
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.dll
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\refint\Ejercicio02.dll
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.pdb
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\ref\Ejercicio02.dll
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\bin\Debug\net8.0\Ejercicio02.exe
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\bin\Debug\net8.0\Ejercicio02.deps.json
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\bin\Debug\net8.0\Ejercicio02.runtimeconfig.json
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\bin\Debug\net8.0\Ejercicio02.dll
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\bin\Debug\net8.0\Ejercicio02.pdb
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.AssemblyInfoInputs.cache
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.AssemblyInfo.cs
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.csproj.CoreCompileInputs.cache
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.dll
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\refint\Ejercicio02.dll
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.pdb
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\Ejercicio02.genruntimeconfig.cache
+C:\Users\isidr\OneDrive\Escritorio\EjerciciosAutorepasoPOO - Aguirrebarrena Isidro, Migoni Luciano, Blumberg Leonel\Ejercicio02\obj\Debug\net8.0\ref\Ejercicio02.dll

@@ -1,0 +1,14 @@
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\bin\Debug\net9.0\Ejercicio011.exe
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\bin\Debug\net9.0\Ejercicio011.deps.json
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\bin\Debug\net9.0\Ejercicio011.runtimeconfig.json
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\bin\Debug\net9.0\Ejercicio011.dll
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\bin\Debug\net9.0\Ejercicio011.pdb
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\obj\Debug\net9.0\Ejercicio011.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\obj\Debug\net9.0\Ejercicio011.AssemblyInfoInputs.cache
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\obj\Debug\net9.0\Ejercicio011.AssemblyInfo.cs
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\obj\Debug\net9.0\Ejercicio011.csproj.CoreCompileInputs.cache
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\obj\Debug\net9.0\Ejercicio011.dll
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\obj\Debug\net9.0\refint\Ejercicio011.dll
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\obj\Debug\net9.0\Ejercicio011.pdb
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\obj\Debug\net9.0\Ejercicio011.genruntimeconfig.cache
+C:\Users\lucia\Documents\Programacion\POO\Ejercicio011\Ejercicio011\obj\Debug\net9.0\ref\Ejercicio011.dll
