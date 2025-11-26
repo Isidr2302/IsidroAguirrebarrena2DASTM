@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6C57F-7C1E-416D-A31A-B2634633ADFC}|Modelo\\Modelo.csproj|c:\\users\\isidr\\onedrive\\escritorio\\segundo parcial isidro aguirrebarrena\\modelo\\repositoriomovimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6C57F-7C1E-416D-A31A-B2634633ADFC}|Modelo\\Modelo.csproj|solutionrelative:modelo\\repositoriomovimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B3C93A7-8BB8-4875-95A3-1BBA943DC902}|Vista\\Vista.csproj|c:\\users\\isidr\\onedrive\\escritorio\\segundo parcial isidro aguirrebarrena\\vista\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B3C93A7-8BB8-4875-95A3-1BBA943DC902}|Vista\\Vista.csproj|solutionrelative:vista\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC72FB62-A338-469B-961E-716E9DF04F8A}|Entidades\\Entidades.csproj|c:\\users\\isidr\\onedrive\\escritorio\\segundo parcial isidro aguirrebarrena\\entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC72FB62-A338-469B-961E-716E9DF04F8A}|Entidades\\Entidades.csproj|solutionrelative:entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC72FB62-A338-469B-961E-716E9DF04F8A}|Entidades\\Entidades.csproj|c:\\users\\isidr\\onedrive\\escritorio\\segundo parcial isidro aguirrebarrena\\entidades\\cuentacorriente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC72FB62-A338-469B-961E-716E9DF04F8A}|Entidades\\Entidades.csproj|solutionrelative:entidades\\cuentacorriente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC72FB62-A338-469B-961E-716E9DF04F8A}|Entidades\\Entidades.csproj|c:\\users\\isidr\\onedrive\\escritorio\\segundo parcial isidro aguirrebarrena\\entidades\\movimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC72FB62-A338-469B-961E-716E9DF04F8A}|Entidades\\Entidades.csproj|solutionrelative:entidades\\movimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6C57F-7C1E-416D-A31A-B2634633ADFC}|Modelo\\Modelo.csproj|c:\\users\\isidr\\onedrive\\escritorio\\segundo parcial isidro aguirrebarrena\\modelo\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6C57F-7C1E-416D-A31A-B2634633ADFC}|Modelo\\Modelo.csproj|solutionrelative:modelo\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6C57F-7C1E-416D-A31A-B2634633ADFC}|Modelo\\Modelo.csproj|c:\\users\\isidr\\onedrive\\escritorio\\segundo parcial isidro aguirrebarrena\\modelo\\repositorioclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6C57F-7C1E-416D-A31A-B2634633ADFC}|Modelo\\Modelo.csproj|solutionrelative:modelo\\repositorioclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4F6C57F-7C1E-416D-A31A-B2634633ADFC}|Modelo\\Modelo.csproj|c:\\users\\isidr\\onedrive\\escritorio\\segundo parcial isidro aguirrebarrena\\modelo\\repositoriocuentas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4F6C57F-7C1E-416D-A31A-B2634633ADFC}|Modelo\\Modelo.csproj|solutionrelative:modelo\\repositoriocuentas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B3C93A7-8BB8-4875-95A3-1BBA943DC902}|Vista\\Vista.csproj|C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\vista\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6B3C93A7-8BB8-4875-95A3-1BBA943DC902}|Vista\\Vista.csproj|solutionrelative:vista\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RepositorioMovimientos.cs",
+              "DocumentMoniker": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Modelo\\RepositorioMovimientos.cs",
+              "RelativeDocumentMoniker": "Modelo\\RepositorioMovimientos.cs",
+              "ToolTip": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Modelo\\RepositorioMovimientos.cs",
+              "RelativeToolTip": "Modelo\\RepositorioMovimientos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T00:28:31.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RepositorioCuentas.cs",
+              "DocumentMoniker": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Modelo\\RepositorioCuentas.cs",
+              "RelativeDocumentMoniker": "Modelo\\RepositorioCuentas.cs",
+              "ToolTip": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Modelo\\RepositorioCuentas.cs",
+              "RelativeToolTip": "Modelo\\RepositorioCuentas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T00:23:29.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RepositorioClientes.cs",
+              "DocumentMoniker": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Modelo\\RepositorioClientes.cs",
+              "RelativeDocumentMoniker": "Modelo\\RepositorioClientes.cs",
+              "ToolTip": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Modelo\\RepositorioClientes.cs",
+              "RelativeToolTip": "Modelo\\RepositorioClientes.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T00:18:48.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Modelo\\Context.cs",
+              "RelativeDocumentMoniker": "Modelo\\Context.cs",
+              "ToolTip": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Modelo\\Context.cs",
+              "RelativeToolTip": "Modelo\\Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T00:13:39.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Movimiento.cs",
+              "DocumentMoniker": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Entidades\\Movimiento.cs",
+              "RelativeDocumentMoniker": "Entidades\\Movimiento.cs",
+              "ToolTip": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Entidades\\Movimiento.cs",
+              "RelativeToolTip": "Entidades\\Movimiento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T00:13:19.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CuentaCorriente.cs",
+              "DocumentMoniker": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Entidades\\CuentaCorriente.cs",
+              "RelativeDocumentMoniker": "Entidades\\CuentaCorriente.cs",
+              "ToolTip": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Entidades\\CuentaCorriente.cs",
+              "RelativeToolTip": "Entidades\\CuentaCorriente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T00:11:16.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Entidades\\Cliente.cs",
+              "RelativeDocumentMoniker": "Entidades\\Cliente.cs",
+              "ToolTip": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Entidades\\Cliente.cs",
+              "RelativeToolTip": "Entidades\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T00:08:47.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Vista\\Form1.cs",
+              "RelativeDocumentMoniker": "Vista\\Form1.cs",
+              "ToolTip": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Vista\\Form1.cs",
+              "RelativeToolTip": "Vista\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T21:04:06.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Vista\\Form1.cs",
+              "RelativeDocumentMoniker": "Vista\\Form1.cs",
+              "ToolTip": "C:\\Users\\isidr\\OneDrive\\Escritorio\\Segundo Parcial Isidro Aguirrebarrena\\Segundo Parcial Isidro Aguirrebarrena\\Vista\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Segundo Parcial Isidro Aguirrebarrena\\Vista\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T20:42:59.751Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
